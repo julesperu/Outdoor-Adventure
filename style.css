@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+html,body {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat';
+    margin: 0px;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+h2 {
+    font-size: 34px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+p {
+    font-family: "Noto sans", sans-serif;
+    font-size: 16px;
+    margin: 0px;
+}
+
+.exploretheworld {
+    padding: 0px 0px 0px 570px;
+    font-weight: 400;
+}
+
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(./assets/images/BackGround_Home_01.jpg);
+    height: 750px;
+    background-size: cover;
+    color: white;
+    background-attachment: fixed;
+}
+
+footer {
+    height: 82.406px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #191919;
+    font-family: "Noto sans", sans-serif;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    font-size: 16px;
+    margin: 0px;
+}
+
+#footer-p {
+    margin-bottom: 28px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav img {
+    height: 37px;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+}
+
+header h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-weight: bold;
+}
+
+header a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid red;
+}
+
+.citation {
+    width: 100vw;
+    padding: 50px 0px 50px 0px;
+    background-color: #ededed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+    flex-direction: row;
+}
+
+.citation div img {
+    width: 55%;
+}
+
+.citation-texte {
+    font-family: "Noto sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
